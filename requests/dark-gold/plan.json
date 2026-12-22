@@ -1,0 +1,198 @@
+{
+ "title": "Темное золото",
+ "styles": [
+  "ambient_film",
+  "minimalism"
+ ],
+ "seconds": 86,
+ "tempo_bpm": 51.7,
+ "meter": "6/8",
+ "key": "D minor",
+ "language": "modal",
+ "library": "plain",
+ "library_notes": [
+  "afl_sus, bcl_sus, vibes, vla_harm, vln_harm есть только в Sonatina — для них Sonatina (не для рекламы)."
+ ],
+ "defaults": [
+  "sync.video_file",
+  "library",
+  "commercial_ad",
+  "themes",
+  "characters",
+  "silences",
+  "deliver",
+  "iteration.sketch_first",
+  "iteration.sketch_seconds",
+  "iteration.ask_before_full"
+ ],
+ "sections": [
+  {
+   "t0": 0,
+   "t1": 14.4,
+   "label": "волосы",
+   "mood": "волнение без размера",
+   "intensity": 0.3,
+   "note": "шорох, скрытый хромой пульс, обрывки напева",
+   "leader": "альтовая флейта обрывками, шорох",
+   "texture": "шорох и наплывающие длинные ноты",
+   "register": "mid",
+   "pulse": "irregular",
+   "dynamic": "pp"
+  },
+  {
+   "t0": 14.4,
+   "t1": 23.68,
+   "label": "коса",
+   "mood": "усмирение",
+   "intensity": 0.45,
+   "note": "напев ясно и целиком, альты",
+   "leader": "альты",
+   "texture": "напев с басом",
+   "register": "mid",
+   "pulse": "steady",
+   "dynamic": "p"
+  },
+  {
+   "t0": 23.68,
+   "t1": 27.4,
+   "label": "жакет",
+   "mood": "сухо, устало",
+   "intensity": 0.45,
+   "note": "трёхголосный канон, одна нить хромает",
+   "leader": "альты → виолончели → скрипки",
+   "texture": "трёхголосный канон в одном регистре, сухо",
+   "register": "mid",
+   "pulse": "driving",
+   "dynamic": "p"
+  },
+  {
+   "t0": 27.4,
+   "t1": 35.0,
+   "label": "перья",
+   "mood": "взъерошенность",
+   "intensity": 0.5,
+   "note": "флажолеты сходятся почти в унисон",
+   "leader": "скрипки (третья прядь), флажолеты",
+   "texture": "канон и рой флажолетов, сходящийся к одной ноте",
+   "register": "high",
+   "pulse": "driving",
+   "dynamic": "mp"
+  },
+  {
+   "t0": 35.0,
+   "t1": 40.4,
+   "label": "паркет",
+   "mood": "осыпание",
+   "intensity": 0.55,
+   "note": "канон падает на дерево",
+   "leader": "маримба и древки",
+   "texture": "осыпание одиночными ударами",
+   "register": "high → low",
+   "pulse": "irregular",
+   "dynamic": "p"
+  },
+  {
+   "t0": 40.4,
+   "t1": 44.08,
+   "label": "шаги",
+   "mood": "настороженность",
+   "intensity": 0.4,
+   "note": "первый шаг",
+   "leader": "шаги",
+   "texture": "одни шаги над тихим басом",
+   "register": "low",
+   "pulse": "slow",
+   "dynamic": "mp"
+  },
+  {
+   "t0": 44.08,
+   "t1": 52.0,
+   "label": "почерк",
+   "mood": "хромота",
+   "intensity": 0.6,
+   "note": "ноты напева на шагах, из верха в бас",
+   "leader": "альты → виолончели → басы",
+   "texture": "по ноте на шаг",
+   "register": "high → low",
+   "pulse": "irregular",
+   "dynamic": "mf"
+  },
+  {
+   "t0": 52.0,
+   "t1": 62.9,
+   "label": "след",
+   "mood": "тяжесть",
+   "intensity": 0.7,
+   "note": "тень ушла: напев в басу, в ритме хромоты",
+   "leader": "виолончели и басы в октаву",
+   "texture": "напев в басу в ритме хромоты, флажолет лунного света",
+   "register": "low",
+   "pulse": "irregular",
+   "dynamic": "f"
+  },
+  {
+   "t0": 62.9,
+   "t1": 73.2,
+   "label": "верь ему",
+   "mood": "утрата",
+   "intensity": 0.4,
+   "note": "напев пробует вернуться",
+   "leader": "альты",
+   "texture": "напев, теряющий ноты",
+   "register": "mid",
+   "pulse": "slow",
+   "dynamic": "p"
+  },
+  {
+   "t0": 73.2,
+   "t1": 86,
+   "label": "петля",
+   "mood": "шорох",
+   "intensity": 0.3,
+   "note": "возврат к началу",
+   "leader": "шорох",
+   "texture": "шорох и наплывающие длинные ноты",
+   "register": "low",
+   "pulse": "irregular",
+   "dynamic": "pp"
+  }
+ ],
+ "hits": [
+  {
+   "t": 69.3,
+   "label": "осыпается",
+   "kind": "accent",
+   "intensity": 0.3,
+   "note": "буквы падают, ноты выпадают",
+   "mood": "",
+   "characters": []
+  }
+ ],
+ "silences": [],
+ "themes": [],
+ "characters": [],
+ "avoid": [
+  "активная мелодия поверх речи",
+  "резкие удары без метки",
+  "мажорной сладости; хоррора тремоло и кластером; отдельного «мотива зверя»; музыки-хроники; шкатулочного блеска"
+ ],
+ "devices": [
+  "pad",
+  "spores",
+  "swell",
+  "heartbeat",
+  "arpeggio (редко)"
+ ],
+ "ending": "open",
+ "deliver": [
+  "mp3",
+  "midi",
+  "pdf",
+  "report"
+ ],
+ "sketch": {
+  "sketch_first": true,
+  "sketch_seconds": 60,
+  "ask_before_full": false
+ }
+}
