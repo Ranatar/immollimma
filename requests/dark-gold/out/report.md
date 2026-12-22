@@ -1,11 +1,11 @@
 # Report: Темное золото
 
-- length 88.6 s; level p10/p50/p90 -36.4/-27.2/-21.2 dBFS; peak -1.0 dBFS
+- length 88.6 s; level p10/p50/p90 -34.9/-26.7/-21.1 dBFS; peak -1.0 dBFS
 - gaps ≥ 1 s below −50 dBFS: none
-- clipped samples: 0; isolated clicks at: [np.float64(43.3), np.float64(43.4), np.float64(46.2), np.float64(47.7), np.float64(49.8), np.float64(49.9), np.float64(50.0), np.float64(51.9), np.float64(52.1), np.float64(62.2), np.float64(68.7), np.float64(68.8), np.float64(68.9), np.float64(69.0), np.float64(69.1), np.float64(69.2), np.float64(71.3), np.float64(71.4), np.float64(71.5), np.float64(71.6)]
-- centroid median 569 Hz; share above 2 kHz median -13.6 dB
+- clipped samples: 0; isolated clicks at: [np.float64(43.3), np.float64(43.4), np.float64(46.1), np.float64(46.2), np.float64(49.9), np.float64(62.2), np.float64(68.7), np.float64(68.8), np.float64(68.9), np.float64(69.0), np.float64(69.1), np.float64(69.2), np.float64(71.3), np.float64(71.4), np.float64(71.5), np.float64(71.6), np.float64(71.7), np.float64(71.8), np.float64(71.9), np.float64(72.0)]
+- centroid median 655 Hz; share above 2 kHz median -12.1 dB
 - flat stretches (diversity < 60 % of the median, 20 s windows): none
-- strongest changes (novelty peaks), s: [4.8, 9.2, 9.8, 16.5, 35.5, 38.2, 50.8, 63.0, 71.2, 74.8, 83.8, 84.2]
+- strongest changes (novelty peaks), s: [4.0, 4.8, 9.2, 16.2, 38.5, 39.0, 50.5, 51.0, 63.0, 70.2, 71.0, 84.5]
 
 ## Score
 - notes: 373, parts: 22, densest 10 s: 92 notes at 30–… s
@@ -37,6 +37,6 @@
 | Harp | -36.8 |
 | Moon | -37.9 |
 | Wave Cellos | -38.5 |
-| Feathers | -39.6 |
+| Feathers | -39.7 |
 
 ![report](report.png)
