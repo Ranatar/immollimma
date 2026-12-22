@@ -20,7 +20,7 @@
 | Violas | -26.0 |
 | Cellos solo line | -26.6 |
 | Basses trace | -27.1 |
-| Violins | -28.3 |
+| Violins | -28.5 |
 | Cellos pizz | -30.1 |
 | Alto flute | -30.4 |
 | Violas pizz | -31.3 |
@@ -32,7 +32,7 @@
 | Cellos | -33.9 |
 | Hidden pulse | -34.1 |
 | Violins col legno | -34.4 |
-| Bass clarinet | -35.1 |
+| Bass clarinet | -35.0 |
 | Wave Violas | -35.7 |
 | Harp | -36.8 |
 | Moon | -37.9 |
