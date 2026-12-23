@@ -96,9 +96,9 @@
  },
  "parts_lufs": {
   "Strings": -39.3,
-  "Flute": -40.6,
-  "Clarinet": -43.1,
+  "Flute": -41.3,
   "Harp": -43.5,
+  "Clarinet": -43.9,
   "Pizzicato": -43.9,
   "Halo": -45.9,
   "Alto flute": -46.3,
@@ -108,5 +108,5 @@
   "Violas harmonics": -50.1,
   "Violins harmonics": -53.4
  },
- "seconds_taken": 38.0
+ "seconds_taken": 37.2
 }

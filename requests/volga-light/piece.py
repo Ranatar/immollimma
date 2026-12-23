@@ -295,7 +295,7 @@ def build(ctx):
         ms = [q for q in ladder(FIVE, top - 12, top)][::-1]
         for i in range(5 + j % 3):
             hi_ = i % 2 == 0
-            n("fl_stac" if j % 2 == 0 else "cl_stac", (ms[i // 2] if j % 2 == 0 else ms[i // 2] - 12) - (0 if hi_ else 2 if (ms[i // 2] - 2) % 12 in FIVE else 3), t + i * 0.088, 0.09, vel=0.52 - 0.03 * i, gain=0.24 - 0.018 * i,
+            n("fl_stac" if j % 2 == 0 else "cl_stac", (ms[i // 2] if j % 2 == 0 else ms[i // 2] - 12) - (0 if hi_ else 2 if (ms[i // 2] - 2) % 12 in FIVE else 3), t + i * 0.088, 0.09, vel=0.52 - 0.03 * i, gain=0.14 - 0.011 * i,
               pan=-0.4 + 0.16 * j, part="Flute" if j % 2 == 0 else "Clarinet")
     run("harp", ladder(FIVE, 54, 94), 97.45, 0.052, 0.13, vel=0.46, pan=-0.4, pan1=0.5, part="Harp", swell=0.7)
 
