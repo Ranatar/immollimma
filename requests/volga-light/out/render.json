@@ -10,31 +10,31 @@
   "VSCO 2 Community Edition (Versilian Studios, Sam Gossner), CC0"
  ],
  "by_instrument": {
-  "afl_sus@sso": 44,
+  "afl_sus@sso": 45,
   "bcl_sus@sso": 4,
   "celesta@sso": 21,
   "cl_stac@vsco": 36,
-  "cl_sus@plain": 62,
+  "cl_sus@plain": 60,
   "fl_stac@vsco": 23,
-  "fl_sus@plain": 86,
-  "harp@plain": 340,
-  "hn_sus@plain": 8,
+  "fl_sus@plain": 82,
+  "harp@plain": 332,
+  "hn_sus@plain": 5,
   "sample@sso": 4,
   "vc_harm@sso": 1,
   "vc_pizz@plain": 16,
-  "vc_sus@plain": 18,
-  "vla_harm@sso": 43,
+  "vc_sus@plain": 10,
+  "vla_harm@sso": 44,
   "vla_pizz@plain": 18,
-  "vla_sus@plain": 41,
-  "vln_harm@sso": 62,
+  "vla_sus@plain": 38,
+  "vln_harm@sso": 63,
   "vln_pizz@plain": 15,
-  "vln_sus@plain": 30,
+  "vln_sus@plain": 28,
   "vln_trem@plain": 5
  },
  "substitutions": {},
  "missing": {},
  "out_of_range_rescued": {},
- "sfizz_notes": 182,
+ "sfizz_notes": 185,
  "lengthened": 0,
  "window": [
   0.0,
@@ -46,7 +46,7 @@
   "midi": "/home/claude/immollimma/requests/volga-light/out/score.mid",
   "lost": {
    "raw samples (noises, unpitched percussion)": 4,
-   "notes with a glissando inside": 70
+   "notes with a glissando inside": 75
   },
   "musicxml": "/home/claude/immollimma/requests/volga-light/out/score.musicxml",
   "pdf": "/home/claude/immollimma/requests/volga-light/out/score.pdf",
@@ -85,11 +85,9 @@
    22.8,
    29.5,
    41.2,
-   59.5,
    71.5,
-   99.5,
-   100.2,
-   101.2,
+   99.2,
+   101.0,
    104.0,
    105.8,
    109.5
@@ -97,10 +95,10 @@
   "png": "/home/claude/immollimma/requests/volga-light/out/report.png"
  },
  "parts_lufs": {
-  "Strings": -39.0,
-  "Flute": -40.8,
-  "Clarinet": -42.4,
-  "Harp": -43.4,
+  "Strings": -39.3,
+  "Flute": -40.6,
+  "Clarinet": -43.1,
+  "Harp": -43.5,
   "Pizzicato": -43.9,
   "Halo": -45.9,
   "Alto flute": -46.3,
@@ -108,7 +106,7 @@
   "Bass clarinet": -47.6,
   "Celesta": -48.6,
   "Violas harmonics": -50.1,
-  "Violins harmonics": -53.6
+  "Violins harmonics": -53.4
  },
- "seconds_taken": 57.0
+ "seconds_taken": 38.0
 }
