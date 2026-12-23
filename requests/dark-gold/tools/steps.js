@@ -1,7 +1,7 @@
 // Шаги и скрип — прямо из кода фильма: node steps.js dark-gold.html steps.wav steps.json
 const fs = require('fs'), [,, page, wav, log] = process.argv, src = fs.readFileSync(page, 'utf8');
 const cut = (a, b) => { const i = src.indexOf(a), j = src.indexOf(b, i); if (i < 0 || j < 0) throw new Error('нет куска: ' + a); return src.slice(i, j); };
-const code = [cut('const clamp = ', 'const inOut'), cut('const hash = n', 'let seed'), 'const TOTAL = 86;', cut('const way = (() => {', '/* ───────── карта следов'), cut('function synth(sr)', 'const sound = {')].join('\n');
+const code = [cut('const clamp = ', 'const inOut'), cut('const hash = (n)', 'let seed'), 'const TOTAL = 86;', cut('const way = ', '/* ───────── карта следов'), cut('function synth(sr)', 'const sound = {')].join('\n');
 const { steps, synth } = new Function(code + '\nreturn { steps, synth };')();
 const SR = 48000, ch = synth(SR), n = ch[0].length;
 // последние скрипы остаются без музыки — подняты, чтобы их было слышно
