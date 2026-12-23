@@ -1,0 +1,52 @@
+{
+ "version": 1,
+ "title": "Ловец света на Волге",
+ "purpose": "video",
+ "duration_s": 124,
+ "sync": {
+  "mode": "cues",
+  "cues_file": "cues.json"
+ },
+ "style": {
+  "cards": [
+   "ambient_film"
+  ],
+  "mood": "Мир — нойз (ветер, снег, поющий лёд), свет — арабески без темы, в духе Дебюсси. Ирония и лёгкость: большое умаляется.",
+  "references": "Стихотворение «Ловец света на Волге»; Дебюсси, «Паруса» — целотонная гамма с пентатоникой в середине.",
+  "avoid": "мелодической линии; шипения; шкатулочного блеска; пафоса; отдельной «темы планеты»"
+ },
+ "language": "modal",
+ "tempo_bpm": 60,
+ "meter": "4/4",
+ "ensemble": {
+  "size": "chamber",
+  "include": [
+   "fl_sus",
+   "afl_sus",
+   "cl_sus",
+   "harp",
+   "vln_harm",
+   "vla_harm",
+   "vla_sus",
+   "vc_sus"
+  ],
+  "exclude": [
+   "timp",
+   "glock",
+   "xylo"
+  ],
+  "noises": true,
+  "processing": true
+ },
+ "dramaturgy": {
+  "arc": "река → скрип → катушка → радуга сжимается → укусы → семь звуков становятся шестью → ясно → пляска → тишина мира → узел → ветер",
+  "climax_s": 44,
+  "ending": "open"
+ },
+ "deliverables": [
+  "mp3",
+  "midi",
+  "pdf",
+  "report"
+ ]
+}

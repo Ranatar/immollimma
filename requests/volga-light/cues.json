@@ -1,0 +1,160 @@
+{
+ "version": 1,
+ "duration_s": 124,
+ "fps": 24,
+ "video": "volga-light-3.mp4",
+ "cues": [
+  {
+   "t": 0,
+   "label": "река",
+   "kind": "section",
+   "intensity": 0.3,
+   "note": "верёвка раскручивается, бросок, луч пойман"
+  },
+  {
+   "t": 5.36,
+   "label": "поймал",
+   "kind": "accent",
+   "intensity": 0.6
+  },
+  {
+   "t": 10.4,
+   "label": "ползком",
+   "kind": "section",
+   "intensity": 0.25,
+   "note": "скрип снега под варежками; луч принюхивается"
+  },
+  {
+   "t": 21.6,
+   "label": "секонд",
+   "kind": "section",
+   "intensity": 0.2,
+   "note": "луч читает бирку, на миг ясно"
+  },
+  {
+   "t": 30,
+   "label": "намотка",
+   "kind": "section",
+   "intensity": 0.45,
+   "note": "лучи всей Волги сжимаются в катушку"
+  },
+  {
+   "t": 41,
+   "label": "радуга",
+   "kind": "section",
+   "intensity": 0.7,
+   "note": "горизонт сжимается до пиджака, шесть лучей висят и корчатся"
+  },
+  {
+   "t": 45.15,
+   "label": "радуга на пиджаке",
+   "kind": "accent",
+   "intensity": 0.6
+  },
+  {
+   "t": 58.5,
+   "label": "Планета",
+   "kind": "section",
+   "intensity": 0.25,
+   "note": "луч бегает вокруг планеты на бирке"
+  },
+  {
+   "t": 64.2,
+   "label": "хрум",
+   "kind": "section",
+   "intensity": 0.45,
+   "note": "четыре укуса"
+  },
+  {
+   "t": 65.3,
+   "label": "хрум",
+   "kind": "accent",
+   "intensity": 0.6
+  },
+  {
+   "t": 66.35,
+   "label": "хрум",
+   "kind": "accent",
+   "intensity": 0.6
+  },
+  {
+   "t": 67.4,
+   "label": "хрум",
+   "kind": "accent",
+   "intensity": 0.6
+  },
+  {
+   "t": 68.5,
+   "label": "хрум",
+   "kind": "accent",
+   "intensity": 0.6
+  },
+  {
+   "t": 70.3,
+   "label": "без голубого",
+   "kind": "section",
+   "intensity": 0.35,
+   "note": "варежка тычет; G и A сливаются"
+  },
+  {
+   "t": 77.1,
+   "label": "шесть цветов",
+   "kind": "accent",
+   "intensity": 0.6
+  },
+  {
+   "t": 78,
+   "label": "повесил свет",
+   "kind": "section",
+   "intensity": 0.55,
+   "note": "бельё из света на ветру"
+  },
+  {
+   "t": 84.5,
+   "label": "видеть",
+   "kind": "section",
+   "intensity": 0.45,
+   "note": "лучи озираются; в 88,9–92,2 всё ясно"
+  },
+  {
+   "t": 89.8,
+   "label": "ясно",
+   "kind": "accent",
+   "intensity": 0.6
+  },
+  {
+   "t": 91.9,
+   "label": "весело",
+   "kind": "section",
+   "intensity": 0.6,
+   "note": "пляска и смех"
+  },
+  {
+   "t": 98.4,
+   "label": "масса покоя",
+   "kind": "section",
+   "intensity": 0.2,
+   "note": "мир замер, движется только свет"
+  },
+  {
+   "t": 98.4,
+   "label": "мир замер",
+   "kind": "accent",
+   "intensity": 0.6
+  },
+  {
+   "t": 105.6,
+   "label": "бантик",
+   "kind": "section",
+   "intensity": 0.5,
+   "note": "доел, завязал"
+  },
+  {
+   "t": 114.4,
+   "label": "петля",
+   "kind": "section",
+   "intensity": 0.2,
+   "note": "отход, бант дрожит, ветер"
+  }
+ ]
+}

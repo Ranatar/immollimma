@@ -1,0 +1,314 @@
+{
+ "title": "Ловец света на Волге",
+ "styles": [
+  "ambient_film"
+ ],
+ "seconds": 124,
+ "tempo_bpm": 60,
+ "meter": "4/4",
+ "key": null,
+ "language": "modal",
+ "library": "plain",
+ "library_notes": [
+  "afl_sus, choir, vibes, vla_harm, vln_harm есть только в Sonatina — для них Sonatina (не для рекламы)."
+ ],
+ "defaults": [
+  "sync.video_file",
+  "key",
+  "library",
+  "commercial_ad",
+  "themes",
+  "characters",
+  "silences",
+  "deliver",
+  "iteration.sketch_first",
+  "iteration.sketch_seconds",
+  "iteration.ask_before_full",
+  "notes"
+ ],
+ "sections": [
+  {
+   "t0": 0,
+   "t1": 10.4,
+   "label": "река",
+   "mood": "",
+   "intensity": 0.3,
+   "note": "верёвка раскручивается, бросок, луч пойман",
+   "leader": "cl_sus",
+   "texture": "реверс-подъёмы к монтажным точкам",
+   "register": "low",
+   "pulse": "slow",
+   "dynamic": "pp"
+  },
+  {
+   "t0": 10.4,
+   "t1": 21.6,
+   "label": "ползком",
+   "mood": "",
+   "intensity": 0.25,
+   "note": "скрип снега под варежками; луч принюхивается",
+   "leader": "vc_sus",
+   "texture": "низкий пульс",
+   "register": "mid",
+   "pulse": "slow",
+   "dynamic": "pp"
+  },
+  {
+   "t0": 21.6,
+   "t1": 30,
+   "label": "секонд",
+   "mood": "",
+   "intensity": 0.2,
+   "note": "луч читает бирку, на миг ясно",
+   "leader": "vibes",
+   "texture": "медленные пэды струнных и органа",
+   "register": "wide",
+   "pulse": "slow",
+   "dynamic": "pp"
+  },
+  {
+   "t0": 30,
+   "t1": 41,
+   "label": "намотка",
+   "mood": "",
+   "intensity": 0.45,
+   "note": "лучи всей Волги сжимаются в катушку",
+   "leader": "harp",
+   "texture": "реверс-подъёмы к монтажным точкам",
+   "register": "low",
+   "pulse": "slow",
+   "dynamic": "p"
+  },
+  {
+   "t0": 41,
+   "t1": 58.5,
+   "label": "радуга",
+   "mood": "",
+   "intensity": 0.7,
+   "note": "горизонт сжимается до пиджака, шесть лучей висят и корчатся",
+   "leader": "fl_sus",
+   "texture": "медленные пэды струнных и органа",
+   "register": "wide",
+   "pulse": "none",
+   "dynamic": "mf"
+  },
+  {
+   "t0": 58.5,
+   "t1": 64.2,
+   "label": "Планета",
+   "mood": "",
+   "intensity": 0.25,
+   "note": "луч бегает вокруг планеты на бирке",
+   "leader": "choir",
+   "texture": "редкие колокольные ноты",
+   "register": "mid",
+   "pulse": "none",
+   "dynamic": "pp"
+  },
+  {
+   "t0": 64.2,
+   "t1": 70.3,
+   "label": "хрум",
+   "mood": "",
+   "intensity": 0.45,
+   "note": "четыре укуса",
+   "leader": "harp",
+   "texture": "низкий пульс",
+   "register": "mid",
+   "pulse": "none",
+   "dynamic": "p"
+  },
+  {
+   "t0": 70.3,
+   "t1": 78,
+   "label": "без голубого",
+   "mood": "",
+   "intensity": 0.35,
+   "note": "варежка тычет; G и A сливаются",
+   "leader": "vla_sus",
+   "texture": "реверс-подъёмы к монтажным точкам",
+   "register": "wide",
+   "pulse": "none",
+   "dynamic": "p"
+  },
+  {
+   "t0": 78,
+   "t1": 84.5,
+   "label": "повесил свет",
+   "mood": "",
+   "intensity": 0.55,
+   "note": "бельё из света на ветру",
+   "leader": "choir",
+   "texture": "гранулярное облако",
+   "register": "low",
+   "pulse": "slow",
+   "dynamic": "p"
+  },
+  {
+   "t0": 84.5,
+   "t1": 91.9,
+   "label": "видеть",
+   "mood": "",
+   "intensity": 0.45,
+   "note": "лучи озираются; в 88,9–92,2 всё ясно",
+   "leader": "org_quiet",
+   "texture": "низкий пульс",
+   "register": "wide",
+   "pulse": "none",
+   "dynamic": "p"
+  },
+  {
+   "t0": 91.9,
+   "t1": 98.4,
+   "label": "весело",
+   "mood": "",
+   "intensity": 0.6,
+   "note": "пляска и смех",
+   "leader": "vln_harm",
+   "texture": "реверс-подъёмы к монтажным точкам",
+   "register": "mid",
+   "pulse": "slow",
+   "dynamic": "p"
+  },
+  {
+   "t0": 98.4,
+   "t1": 105.6,
+   "label": "масса покоя",
+   "mood": "",
+   "intensity": 0.2,
+   "note": "мир замер, движется только свет",
+   "leader": "fl_sus",
+   "texture": "низкий пульс",
+   "register": "low",
+   "pulse": "slow",
+   "dynamic": "pp"
+  },
+  {
+   "t0": 105.6,
+   "t1": 114.4,
+   "label": "бантик",
+   "mood": "",
+   "intensity": 0.5,
+   "note": "доел, завязал",
+   "leader": "choir",
+   "texture": "редкие колокольные ноты",
+   "register": "mid",
+   "pulse": "slow",
+   "dynamic": "p"
+  },
+  {
+   "t0": 114.4,
+   "t1": 124,
+   "label": "петля",
+   "mood": "",
+   "intensity": 0.2,
+   "note": "отход, бант дрожит, ветер",
+   "leader": "vc_sus",
+   "texture": "реверс-подъёмы к монтажным точкам",
+   "register": "low",
+   "pulse": "none",
+   "dynamic": "pp"
+  }
+ ],
+ "hits": [
+  {
+   "t": 5.36,
+   "label": "поймал",
+   "kind": "accent",
+   "intensity": 0.6,
+   "mood": "",
+   "characters": []
+  },
+  {
+   "t": 45.15,
+   "label": "радуга на пиджаке",
+   "kind": "accent",
+   "intensity": 0.6,
+   "mood": "",
+   "characters": []
+  },
+  {
+   "t": 65.3,
+   "label": "хрум",
+   "kind": "accent",
+   "intensity": 0.6,
+   "mood": "",
+   "characters": []
+  },
+  {
+   "t": 66.35,
+   "label": "хрум",
+   "kind": "accent",
+   "intensity": 0.6,
+   "mood": "",
+   "characters": []
+  },
+  {
+   "t": 67.4,
+   "label": "хрум",
+   "kind": "accent",
+   "intensity": 0.6,
+   "mood": "",
+   "characters": []
+  },
+  {
+   "t": 68.5,
+   "label": "хрум",
+   "kind": "accent",
+   "intensity": 0.6,
+   "mood": "",
+   "characters": []
+  },
+  {
+   "t": 77.1,
+   "label": "шесть цветов",
+   "kind": "accent",
+   "intensity": 0.6,
+   "mood": "",
+   "characters": []
+  },
+  {
+   "t": 89.8,
+   "label": "ясно",
+   "kind": "accent",
+   "intensity": 0.6,
+   "mood": "",
+   "characters": []
+  },
+  {
+   "t": 98.4,
+   "label": "мир замер",
+   "kind": "accent",
+   "intensity": 0.6,
+   "mood": "",
+   "characters": []
+  }
+ ],
+ "silences": [],
+ "themes": [],
+ "characters": [],
+ "avoid": [
+  "активная мелодия поверх речи",
+  "резкие удары без метки",
+  "мелодической линии; шипения; шкатулочного блеска; пафоса; отдельной «темы планеты»"
+ ],
+ "devices": [
+  "pad",
+  "spores",
+  "swell",
+  "heartbeat",
+  "arpeggio (редко)"
+ ],
+ "ending": "open",
+ "deliver": [
+  "mp3",
+  "midi",
+  "pdf",
+  "report"
+ ],
+ "sketch": {
+  "sketch_first": true,
+  "sketch_seconds": 60,
+  "ask_before_full": false
+ }
+}

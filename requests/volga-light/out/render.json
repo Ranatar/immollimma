@@ -1,0 +1,114 @@
+{
+ "backend": "plain",
+ "libraries": [
+  "plain",
+  "sso",
+  "vsco"
+ ],
+ "licenses": [
+  "Sonatina Symphonic Orchestra (Mattias Westlund; SFZ by P. Eastman), CC Sampling Plus 1.0 — not for advertising",
+  "VSCO 2 Community Edition (Versilian Studios, Sam Gossner), CC0"
+ ],
+ "by_instrument": {
+  "afl_sus@sso": 44,
+  "bcl_sus@sso": 4,
+  "celesta@sso": 21,
+  "cl_stac@vsco": 36,
+  "cl_sus@plain": 62,
+  "fl_stac@vsco": 23,
+  "fl_sus@plain": 86,
+  "harp@plain": 340,
+  "hn_sus@plain": 8,
+  "sample@sso": 4,
+  "vc_harm@sso": 1,
+  "vc_pizz@plain": 16,
+  "vc_sus@plain": 18,
+  "vla_harm@sso": 43,
+  "vla_pizz@plain": 18,
+  "vla_sus@plain": 41,
+  "vln_harm@sso": 62,
+  "vln_pizz@plain": 15,
+  "vln_sus@plain": 30,
+  "vln_trem@plain": 5
+ },
+ "substitutions": {},
+ "missing": {},
+ "out_of_range_rescued": {},
+ "sfizz_notes": 182,
+ "lengthened": 0,
+ "window": [
+  0.0,
+  124.0
+ ],
+ "seconds": 124.0,
+ "mp3": "/home/claude/immollimma/requests/volga-light/out/audio.mp3",
+ "notation": {
+  "midi": "/home/claude/immollimma/requests/volga-light/out/score.mid",
+  "lost": {
+   "raw samples (noises, unpitched percussion)": 4,
+   "notes with a glissando inside": 70
+  },
+  "musicxml": "/home/claude/immollimma/requests/volga-light/out/score.musicxml",
+  "pdf": "/home/claude/immollimma/requests/volga-light/out/score.pdf",
+  "grid": [
+   4,
+   3
+  ]
+ },
+ "qa": {
+  "gaps": [],
+  "clipped": 0,
+  "clicks": [
+   4.4,
+   11.6,
+   12.2,
+   12.3,
+   12.7,
+   12.9,
+   13.0,
+   13.5,
+   14.0,
+   14.2,
+   14.8,
+   15.3,
+   15.6,
+   16.1,
+   16.6,
+   17.3,
+   17.4,
+   18.7,
+   19.2,
+   19.4
+  ],
+  "flat": [],
+  "bounds": [
+   22.8,
+   29.5,
+   41.2,
+   59.5,
+   71.5,
+   99.5,
+   100.2,
+   101.2,
+   104.0,
+   105.8,
+   109.5
+  ],
+  "png": "/home/claude/immollimma/requests/volga-light/out/report.png"
+ },
+ "parts_lufs": {
+  "Strings": -39.0,
+  "Flute": -40.8,
+  "Clarinet": -42.4,
+  "Harp": -43.4,
+  "Pizzicato": -43.9,
+  "Halo": -45.9,
+  "Alto flute": -46.3,
+  "Horn": -46.8,
+  "Bass clarinet": -47.6,
+  "Celesta": -48.6,
+  "Violas harmonics": -50.1,
+  "Violins harmonics": -53.6
+ },
+ "seconds_taken": 57.0
+}
