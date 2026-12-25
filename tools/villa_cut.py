@@ -32,7 +32,7 @@ def target_for(name, default):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("request")
-    ap.add_argument("--out", default=os.path.expanduser("~/ranatar/html-generated/visual/mansion/src/music"))
+    ap.add_argument("--out", default=os.environ.get("VILLA_MUSIC", os.path.expanduser("~/ranatar/html-generated/visual/mansion/src/music")))
     ap.add_argument("--target", type=float, default=-22.0)
     ap.add_argument("--tail", type=float, default=2.6)
     ap.add_argument("--mono", action="store_true")
