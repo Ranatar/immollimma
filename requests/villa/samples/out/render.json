@@ -19,12 +19,12 @@
   39.5
  ],
  "seconds": 39.5,
- "mp3": "/home/claude/immollimma/requests/villa-samples/out/audio.mp3",
+ "mp3": "/home/claude/immollimma/requests/villa/samples/out/audio.mp3",
  "notation": {
-  "midi": "/home/claude/immollimma/requests/villa-samples/out/score.mid",
+  "midi": "/home/claude/immollimma/requests/villa/samples/out/score.mid",
   "lost": {},
-  "musicxml": "/home/claude/immollimma/requests/villa-samples/out/score.musicxml",
-  "pdf": "/home/claude/immollimma/requests/villa-samples/out/score.pdf",
+  "musicxml": "/home/claude/immollimma/requests/villa/samples/out/score.musicxml",
+  "pdf": "/home/claude/immollimma/requests/villa/samples/out/score.pdf",
   "grid": [
    4
   ]
@@ -46,7 +46,7 @@
    35.2,
    36.5
   ],
-  "png": "/home/claude/immollimma/requests/villa-samples/out/report.png"
+  "png": "/home/claude/immollimma/requests/villa/samples/out/report.png"
  },
- "seconds_taken": 6.5
+ "seconds_taken": 8.0
 }
