@@ -16,7 +16,7 @@ import soundfile as sf
 
 ap = argparse.ArgumentParser()
 ap.add_argument("name")
-ap.add_argument("--out", default=os.environ.get("VILLA_MUSIC", os.path.expanduser("~/ranatar/html-generated/visual/mansion/src/music")) + "/samples")
+ap.add_argument("--out", default=os.environ.get("VILLA_MUSIC", "/home/claude/ranatar/html-generated/visual/mansion/src/music") + "/samples")
 ap.add_argument("--kbps", type=int, default=80)
 a = ap.parse_args()
 req = os.path.join(os.path.dirname(__file__), "..", "requests", "villa-samples")

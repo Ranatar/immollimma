@@ -1,0 +1,71 @@
+{
+ "backend": "plain",
+ "libraries": [
+  "plain",
+  "sso",
+  "vsco"
+ ],
+ "licenses": [
+  "Sonatina Symphonic Orchestra (Mattias Westlund; SFZ by P. Eastman), CC Sampling Plus 1.0 — not for advertising",
+  "VSCO 2 Community Edition (Versilian Studios, Sam Gossner), CC0"
+ ],
+ "by_instrument": {
+  "fl_vib@vsco": 92,
+  "harp@plain": 104,
+  "vc_sus@plain": 22,
+  "vibes@sso": 110,
+  "vln_harm@sso": 4
+ },
+ "substitutions": {},
+ "missing": {},
+ "out_of_range_rescued": {},
+ "sfizz_notes": 52,
+ "lengthened": 0,
+ "window": [
+  0.0,
+  171.17142857142858
+ ],
+ "seconds": 171.17142857142858,
+ "mp3": "/home/claude/immollimma/requests/villa-record-lin/out/audio.mp3",
+ "notation": {
+  "midi": "/home/claude/immollimma/requests/villa-record-lin/out/score.mid",
+  "lost": {},
+  "musicxml": "/home/claude/immollimma/requests/villa-record-lin/out/score.musicxml",
+  "pdf": "/home/claude/immollimma/requests/villa-record-lin/out/score.pdf",
+  "grid": [
+   4,
+   3
+  ]
+ },
+ "qa": {
+  "gaps": [],
+  "clipped": 0,
+  "clicks": [],
+  "flat": [],
+  "bounds": [
+   8.2,
+   16.0,
+   38.8,
+   78.8,
+   86.5,
+   100.8,
+   101.8,
+   105.5,
+   108.8,
+   118.8,
+   123.8,
+   130.2
+  ],
+  "png": "/home/claude/immollimma/requests/villa-record-lin/out/report.png"
+ },
+ "parts_lufs": {
+  "Flauto": -24.5,
+  "Arpa (cammino)": -26.2,
+  "Risposta": -31.8,
+  "Vibrafono": -32.5,
+  "Violoncello": -32.5,
+  "Armonici": -35.2,
+  "Arpa (flag.)": -35.6
+ },
+ "seconds_taken": 31.4
+}

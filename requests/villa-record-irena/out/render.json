@@ -1,0 +1,58 @@
+{
+ "backend": "plain",
+ "libraries": [
+  "vsco"
+ ],
+ "licenses": [
+  "VSCO 2 Community Edition (Versilian Studios, Sam Gossner), CC0"
+ ],
+ "by_instrument": {
+  "piano@vsco": 549
+ },
+ "substitutions": {},
+ "missing": {},
+ "out_of_range_rescued": {},
+ "sfizz_notes": 77,
+ "lengthened": 0,
+ "window": [
+  0.0,
+  131.89363636363743
+ ],
+ "seconds": 131.89363636363743,
+ "mp3": "/home/claude/immollimma/requests/villa-record-irena/out/audio.mp3",
+ "notation": {
+  "midi": "/home/claude/immollimma/requests/villa-record-irena/out/score.mid",
+  "lost": {},
+  "musicxml": "/home/claude/immollimma/requests/villa-record-irena/out/score.musicxml",
+  "pdf": "/home/claude/immollimma/requests/villa-record-irena/out/score.pdf",
+  "grid": [
+   4,
+   3
+  ]
+ },
+ "qa": {
+  "gaps": [],
+  "clipped": 0,
+  "clicks": [],
+  "flat": [],
+  "bounds": [
+   4.5,
+   19.5,
+   26.8,
+   62.8,
+   73.8,
+   77.5,
+   80.2,
+   80.8,
+   122.5,
+   124.8,
+   125.5,
+   129.8
+  ],
+  "png": "/home/claude/immollimma/requests/villa-record-irena/out/report.png"
+ },
+ "parts_lufs": {
+  "Pianoforte": -41.7
+ },
+ "seconds_taken": 20.5
+}

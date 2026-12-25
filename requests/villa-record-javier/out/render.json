@@ -1,0 +1,71 @@
+{
+ "backend": "plain",
+ "libraries": [
+  "plain"
+ ],
+ "licenses": [
+  "VSCO 2 Community Edition (Versilian Studios, Sam Gossner), CC0"
+ ],
+ "by_instrument": {
+  "cb_pizz@plain": 129,
+  "fl_sus@plain": 71,
+  "harp@plain": 482,
+  "ob_sus@plain": 155,
+  "tbn_sus@plain": 54,
+  "tpt_sus@plain": 74,
+  "vc_pizz@plain": 56
+ },
+ "substitutions": {},
+ "missing": {},
+ "out_of_range_rescued": {},
+ "sfizz_notes": 0,
+ "lengthened": 0,
+ "window": [
+  0.0,
+  149.55454545454546
+ ],
+ "seconds": 149.55454545454546,
+ "mp3": "/home/claude/immollimma/requests/villa-record-javier/out/audio.mp3",
+ "notation": {
+  "midi": "/home/claude/immollimma/requests/villa-record-javier/out/score.mid",
+  "lost": {},
+  "musicxml": "/home/claude/immollimma/requests/villa-record-javier/out/score.musicxml",
+  "pdf": "/home/claude/immollimma/requests/villa-record-javier/out/score.pdf",
+  "grid": [
+   4
+  ]
+ },
+ "qa": {
+  "gaps": [],
+  "clipped": 0,
+  "clicks": [],
+  "flat": [],
+  "bounds": [
+   8.0,
+   26.8,
+   32.5,
+   35.0,
+   66.2,
+   80.8,
+   89.0,
+   91.8,
+   92.5,
+   129.0,
+   134.5,
+   136.8
+  ],
+  "png": "/home/claude/immollimma/requests/villa-record-javier/out/report.png"
+ },
+ "parts_lufs": {
+  "Contrapunt": -24.2,
+  "Tenora (oboe)": -24.4,
+  "Tromba": -24.9,
+  "Flabiol (flauto)": -26.1,
+  "Contrabbasso": -28.8,
+  "Arpa (aixeta)": -30.8,
+  "Archi (aixeta)": -33.2,
+  "Arpa": -33.4,
+  "Ottoni": -36.2
+ },
+ "seconds_taken": 32.8
+}
