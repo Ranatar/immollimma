@@ -1,0 +1,50 @@
+{
+ "version": 1,
+ "title": "Двойня фотонов",
+ "purpose": "video",
+ "duration_s": 108,
+ "sync": {
+  "mode": "cues",
+  "cues_file": "cues.json"
+ },
+ "style": {
+  "cards": [
+   "ambient_film"
+  ],
+  "mood": "Протокол о чуде: сухая ирония, казённый гул, и вдруг тишина. Кончается слухом вместо зрения.",
+  "references": "Второе стихотворение цикла «Одиннадцать-м»; Иов 42:5.",
+  "avoid": "голоса, читающего молитву; шипения; бластерных свистов; шкатулочного блеска; подсказки, где второй"
+ },
+ "language": "modal",
+ "tempo_bpm": 60,
+ "meter": "4/4",
+ "ensemble": {
+  "size": "chamber",
+  "include": [
+   "vln_harm",
+   "vla_harm",
+   "bcl_sus",
+   "vc_sus",
+   "vla_sus",
+   "cb_sus"
+  ],
+  "exclude": [
+   "timp",
+   "glock",
+   "xylo"
+  ],
+  "noises": true,
+  "processing": true
+ },
+ "dramaturgy": {
+  "arc": "задержание → цех → камера → допрос → тишина → красный → темнота, где слышно второго",
+  "climax_s": 81,
+  "ending": "open"
+ },
+ "deliverables": [
+  "mp3",
+  "midi",
+  "pdf",
+  "report"
+ ]
+}

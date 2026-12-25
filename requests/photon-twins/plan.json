@@ -1,0 +1,222 @@
+{
+ "title": "Двойня фотонов",
+ "styles": [
+  "ambient_film"
+ ],
+ "seconds": 108,
+ "tempo_bpm": 60,
+ "meter": "4/4",
+ "key": null,
+ "language": "modal",
+ "library": "plain",
+ "library_notes": [
+  "afl_sus, bcl_sus, choir, vibes, vla_harm, vln_harm есть только в Sonatina — для них Sonatina (не для рекламы)."
+ ],
+ "defaults": [
+  "sync.video_file",
+  "key",
+  "library",
+  "commercial_ad",
+  "themes",
+  "characters",
+  "silences",
+  "deliver",
+  "iteration.sketch_first",
+  "iteration.sketch_seconds",
+  "iteration.ask_before_full",
+  "notes"
+ ],
+ "sections": [
+  {
+   "t0": 0,
+   "t1": 8.6,
+   "label": "изгородь",
+   "mood": "",
+   "intensity": 0.3,
+   "note": "побеги сходятся; двойня мечется",
+   "leader": "bcl_sus",
+   "texture": "реверс-подъёмы к монтажным точкам",
+   "register": "low",
+   "pulse": "slow",
+   "dynamic": "pp"
+  },
+  {
+   "t0": 8.6,
+   "t1": 15.7,
+   "label": "эритропоэз",
+   "mood": "",
+   "intensity": 0.4,
+   "note": "двойной удар сердца, рождаются клетки",
+   "leader": "vibes",
+   "texture": "низкий пульс",
+   "register": "mid",
+   "pulse": "slow",
+   "dynamic": "p"
+  },
+  {
+   "t0": 15.7,
+   "t1": 29.2,
+   "label": "цех",
+   "mood": "",
+   "intensity": 0.4,
+   "note": "четыре катушки, одна наоборот; выставлены вправо",
+   "leader": "choir",
+   "texture": "медленные пэды струнных и органа",
+   "register": "wide",
+   "pulse": "slow",
+   "dynamic": "p"
+  },
+  {
+   "t0": 29.2,
+   "t1": 47.5,
+   "label": "косматая камера",
+   "mood": "",
+   "intensity": 0.35,
+   "note": "шерсть, капли ихора",
+   "leader": "vc_sus",
+   "texture": "реверс-подъёмы к монтажным точкам",
+   "register": "low",
+   "pulse": "slow",
+   "dynamic": "p"
+  },
+  {
+   "t0": 47.5,
+   "t1": 59.6,
+   "label": "спины",
+   "mood": "",
+   "intensity": 0.25,
+   "note": "два пол-оборота",
+   "leader": "vln_harm",
+   "texture": "медленные пэды струнных и органа",
+   "register": "wide",
+   "pulse": "none",
+   "dynamic": "pp"
+  },
+  {
+   "t0": 59.6,
+   "t1": 70.4,
+   "label": "посветлое слово",
+   "mood": "",
+   "intensity": 0.35,
+   "note": "вопрос, чепец",
+   "leader": "org_quiet",
+   "texture": "реверс-подъёмы к монтажным точкам",
+   "register": "wide",
+   "pulse": "none",
+   "dynamic": "p"
+  },
+  {
+   "t0": 70.4,
+   "t1": 75.4,
+   "label": "Шма Исраэль",
+   "mood": "",
+   "intensity": 0,
+   "note": "тишина",
+   "leader": "vla_sus",
+   "texture": "медленные пэды струнных и органа",
+   "register": "wide",
+   "pulse": "slow",
+   "dynamic": "pp"
+  },
+  {
+   "t0": 75.4,
+   "t1": 82.2,
+   "label": "покраснел",
+   "mood": "",
+   "intensity": 0.8,
+   "note": "один вниз, другой вверх",
+   "leader": "afl_sus",
+   "texture": "низкий пульс",
+   "register": "wide",
+   "pulse": "none",
+   "dynamic": "mf"
+  },
+  {
+   "t0": 82.2,
+   "t1": 89,
+   "label": "слепота",
+   "mood": "",
+   "intensity": 0.4,
+   "note": "фасетки гаснут",
+   "leader": "vln_harm",
+   "texture": "низкий пульс",
+   "register": "low",
+   "pulse": "slow",
+   "dynamic": "p"
+  },
+  {
+   "t0": 89,
+   "t1": 108,
+   "label": "не найден",
+   "mood": "",
+   "intensity": 0.2,
+   "note": "один слух",
+   "leader": "bcl_sus",
+   "texture": "гранулярное облако",
+   "register": "wide",
+   "pulse": "slow",
+   "dynamic": "pp"
+  }
+ ],
+ "hits": [
+  {
+   "t": 21.6,
+   "label": "вправо",
+   "kind": "accent",
+   "intensity": 0.5,
+   "mood": "",
+   "characters": []
+  },
+  {
+   "t": 60.5,
+   "label": "вопрос",
+   "kind": "accent",
+   "intensity": 0.5,
+   "mood": "",
+   "characters": []
+  },
+  {
+   "t": 66,
+   "label": "чепец",
+   "kind": "accent",
+   "intensity": 0.5,
+   "mood": "",
+   "characters": []
+  },
+  {
+   "t": 82,
+   "label": "красный предел",
+   "kind": "accent",
+   "intensity": 0.5,
+   "mood": "",
+   "characters": []
+  }
+ ],
+ "silences": [],
+ "themes": [],
+ "characters": [],
+ "avoid": [
+  "активная мелодия поверх речи",
+  "резкие удары без метки",
+  "голоса, читающего молитву; шипения; бластерных свистов; шкатулочного блеска; подсказки, где второй"
+ ],
+ "devices": [
+  "pad",
+  "spores",
+  "swell",
+  "heartbeat",
+  "arpeggio (редко)"
+ ],
+ "ending": "open",
+ "deliver": [
+  "mp3",
+  "midi",
+  "pdf",
+  "report"
+ ],
+ "sketch": {
+  "sketch_first": true,
+  "sketch_seconds": 60,
+  "ask_before_full": false
+ }
+}

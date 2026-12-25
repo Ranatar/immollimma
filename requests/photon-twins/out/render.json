@@ -1,0 +1,81 @@
+{
+ "backend": "plain",
+ "libraries": [
+  "plain",
+  "sso"
+ ],
+ "licenses": [
+  "Sonatina Symphonic Orchestra (Mattias Westlund; SFZ by P. Eastman), CC Sampling Plus 1.0 — not for advertising",
+  "VSCO 2 Community Edition (Versilian Studios, Sam Gossner), CC0"
+ ],
+ "by_instrument": {
+  "bcl_sus@sso": 17,
+  "cb_sus@plain": 1,
+  "sample@sso": 1,
+  "vc_sus@plain": 8,
+  "vla_harm@sso": 1,
+  "vla_sus@plain": 7,
+  "vln_harm@sso": 112
+ },
+ "substitutions": {},
+ "missing": {},
+ "out_of_range_rescued": {},
+ "sfizz_notes": 95,
+ "lengthened": 0,
+ "window": [
+  0.0,
+  108.0
+ ],
+ "seconds": 108.0,
+ "mp3": "/home/claude/immollimma/requests/photon-twins/out/audio.mp3",
+ "notation": {
+  "midi": "/home/claude/immollimma/requests/photon-twins/out/score.mid",
+  "lost": {
+   "raw samples (noises, unpitched percussion)": 1,
+   "notes with a glissando inside": 16
+  },
+  "musicxml": "/home/claude/immollimma/requests/photon-twins/out/score.musicxml",
+  "pdf": "/home/claude/immollimma/requests/photon-twins/out/score.pdf",
+  "grid": [
+   4,
+   3
+  ]
+ },
+ "qa": {
+  "gaps": [
+   [
+    70.8,
+    75.3
+   ],
+   [
+    92.9,
+    94.2
+   ]
+  ],
+  "clipped": 0,
+  "clicks": [],
+  "flat": [],
+  "bounds": [
+   6.5,
+   9.0,
+   47.8,
+   51.8,
+   56.2,
+   67.8,
+   73.2,
+   75.5,
+   76.0,
+   89.2,
+   100.5,
+   104.0
+  ],
+  "png": "/home/claude/immollimma/requests/photon-twins/out/report.png"
+ },
+ "parts_lufs": {
+  "Strings": -36.4,
+  "Violin I (seen)": -40.5,
+  "Bass clarinet (the ant)": -40.8,
+  "Violin II (not found)": -44.5
+ },
+ "seconds_taken": 24.9
+}

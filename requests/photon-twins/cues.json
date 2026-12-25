@@ -1,0 +1,102 @@
+{
+ "version": 1,
+ "duration_s": 108,
+ "fps": 30,
+ "video": "photon-twins.mp4",
+ "cues": [
+  {
+   "t": 0,
+   "label": "изгородь",
+   "kind": "section",
+   "intensity": 0.3,
+   "note": "побеги сходятся; двойня мечется"
+  },
+  {
+   "t": 8.6,
+   "label": "эритропоэз",
+   "kind": "section",
+   "intensity": 0.4,
+   "note": "двойной удар сердца, рождаются клетки"
+  },
+  {
+   "t": 15.7,
+   "label": "цех",
+   "kind": "section",
+   "intensity": 0.4,
+   "note": "четыре катушки, одна наоборот; выставлены вправо"
+  },
+  {
+   "t": 21.6,
+   "label": "вправо",
+   "kind": "accent",
+   "intensity": 0.5
+  },
+  {
+   "t": 29.2,
+   "label": "косматая камера",
+   "kind": "section",
+   "intensity": 0.35,
+   "note": "шерсть, капли ихора"
+  },
+  {
+   "t": 47.5,
+   "label": "спины",
+   "kind": "section",
+   "intensity": 0.25,
+   "note": "два пол-оборота"
+  },
+  {
+   "t": 59.6,
+   "label": "посветлое слово",
+   "kind": "section",
+   "intensity": 0.35,
+   "note": "вопрос, чепец"
+  },
+  {
+   "t": 60.5,
+   "label": "вопрос",
+   "kind": "accent",
+   "intensity": 0.5
+  },
+  {
+   "t": 66,
+   "label": "чепец",
+   "kind": "accent",
+   "intensity": 0.5
+  },
+  {
+   "t": 70.4,
+   "label": "Шма Исраэль",
+   "kind": "section",
+   "intensity": 0,
+   "note": "тишина"
+  },
+  {
+   "t": 75.4,
+   "label": "покраснел",
+   "kind": "section",
+   "intensity": 0.8,
+   "note": "один вниз, другой вверх"
+  },
+  {
+   "t": 82,
+   "label": "красный предел",
+   "kind": "accent",
+   "intensity": 0.5
+  },
+  {
+   "t": 82.2,
+   "label": "слепота",
+   "kind": "section",
+   "intensity": 0.4,
+   "note": "фасетки гаснут"
+  },
+  {
+   "t": 89,
+   "label": "не найден",
+   "kind": "section",
+   "intensity": 0.2,
+   "note": "один слух"
+  }
+ ]
+}
