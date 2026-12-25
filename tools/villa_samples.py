@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Набор нот из рендера requests/villa-samples → src/music/samples/<имя>.mp3 + .json (Villa Aureliana).
+"""Набор нот из рендера requests/villa/samples → src/music/samples/<имя>.mp3 + .json (Villa Aureliana).
 
     python3 tools/villa_samples.py piano [--out ПАПКА] [--kbps 80]
 
@@ -19,7 +19,7 @@ ap.add_argument("name")
 ap.add_argument("--out", default=os.environ.get("VILLA_MUSIC", "/home/claude/ranatar/html-generated/visual/mansion/src/music") + "/samples")
 ap.add_argument("--kbps", type=int, default=80)
 a = ap.parse_args()
-req = os.path.join(os.path.dirname(__file__), "..", "requests", "villa-samples")
+req = os.path.join(os.path.dirname(__file__), "..", "requests", "villa", "samples")
 y, sr = sf.read(os.path.join(req, "out", "audio.wav"), always_2d=True)
 meta = json.load(open(os.path.join(req, f"{a.name}.json")))
 z = y.mean(axis=1)[int(meta["lead"] * sr):]

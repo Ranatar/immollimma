@@ -1,0 +1,64 @@
+{
+ "version": 1,
+ "duration_s": 153.6,
+ "fps": null,
+ "video": null,
+ "cues": [
+  {
+   "t": 0.6,
+   "end": 16.6,
+   "label": "Рояль один: такты 1–4",
+   "kind": "section",
+   "note": ""
+  },
+  {
+   "t": 16.6,
+   "end": 32.6,
+   "label": "Аурели: такты 5–8",
+   "kind": "section",
+   "note": ""
+  },
+  {
+   "t": 32.6,
+   "end": 48.6,
+   "label": "Хартли: такты 9–12",
+   "kind": "section",
+   "note": ""
+  },
+  {
+   "t": 48.6,
+   "end": 64.6,
+   "label": "Нина: такты 13–16",
+   "kind": "section",
+   "note": ""
+  },
+  {
+   "t": 64.6,
+   "end": 80.6,
+   "label": "Хавьер: такты 17–20",
+   "kind": "section",
+   "note": ""
+  },
+  {
+   "t": 80.6,
+   "end": 92.6,
+   "label": "Лин: такты 21–23",
+   "kind": "section",
+   "note": ""
+  },
+  {
+   "t": 92.6,
+   "end": 124.6,
+   "label": "Такты посетителя: 24–31",
+   "kind": "section",
+   "note": ""
+  },
+  {
+   "t": 124.6,
+   "end": 153.6,
+   "label": "Кода: такты 32–35",
+   "kind": "section",
+   "note": ""
+  }
+ ]
+}

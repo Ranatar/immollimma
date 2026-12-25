@@ -1,0 +1,74 @@
+{
+ "backend": "plain",
+ "libraries": [
+  "plain",
+  "vsco"
+ ],
+ "licenses": [
+  "VSCO 2 Community Edition (Versilian Studios, Sam Gossner), CC0"
+ ],
+ "by_instrument": {
+  "cb_sus@plain": 30,
+  "cl_sus@plain": 14,
+  "fl_sus@plain": 10,
+  "hn_sus@plain": 12,
+  "ob_sus@plain": 16,
+  "piano@vsco": 549,
+  "tubular@vsco": 7,
+  "vc_sus@plain": 14,
+  "vla_sus@plain": 22
+ },
+ "substitutions": {},
+ "missing": {},
+ "out_of_range_rescued": {},
+ "sfizz_notes": 66,
+ "lengthened": 0,
+ "window": [
+  0.0,
+  151.9
+ ],
+ "seconds": 151.9,
+ "mp3": "/home/claude/immollimma/requests/villa/finale/out/audio.mp3",
+ "notation": {
+  "midi": "/home/claude/immollimma/requests/villa/finale/out/score.mid",
+  "lost": {},
+  "musicxml": "/home/claude/immollimma/requests/villa/finale/out/score.musicxml",
+  "pdf": "/home/claude/immollimma/requests/villa/finale/out/score.pdf",
+  "grid": [
+   4,
+   3
+  ]
+ },
+ "qa": {
+  "gaps": [],
+  "clipped": 0,
+  "clicks": [],
+  "flat": [],
+  "bounds": [
+   17.0,
+   33.5,
+   36.8,
+   44.8,
+   49.2,
+   54.8,
+   55.8,
+   57.2,
+   61.2,
+   76.8,
+   78.8,
+   93.5
+  ],
+  "png": "/home/claude/immollimma/requests/villa/finale/out/report.png"
+ },
+ "parts_lufs": {
+  "Clarinetto (Nina)": -27.9,
+  "Violoncello (Aureli)": -28.3,
+  "Corno (Hartley)": -28.9,
+  "Oboe (Javier)": -29.6,
+  "Flauto (Lin)": -30.0,
+  "Pianoforte (Irena)": -33.3,
+  "Campane": -39.0,
+  "Archi (opora)": -44.7
+ },
+ "seconds_taken": 27.9
+}

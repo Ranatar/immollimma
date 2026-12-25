@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Нарезка рендера на файлы для Villa Aureliana (Ranatar/html-generated, visual/mansion/src/music).
 
-    python3 tools/villa_cut.py requests/villa-motifs [--out ПАПКА] [--target -22] [--tail 2.5] [--mono] [--kbps 96]
+    python3 tools/villa_cut.py requests/villa/motifs [--out ПАПКА] [--target -22] [--tail 2.5] [--mono] [--kbps 96]
 
 Берёт out/audio.wav и разрезы из out/events.json (meta.cuts: [имя, начало, конец звука]); если разрезов нет —
 весь файл одним куском под именем папки без «villa-». Каждый кусок: начало чуть раньше, хвост зала с затуханием,

@@ -1,0 +1,47 @@
+{
+ "backend": "plain",
+ "libraries": [
+  "sso"
+ ],
+ "licenses": [
+  "Sonatina Symphonic Orchestra (Mattias Westlund; SFZ by P. Eastman), CC Sampling Plus 1.0 — not for advertising"
+ ],
+ "by_instrument": {
+  "celesta@sso": 53
+ },
+ "substitutions": {},
+ "missing": {},
+ "out_of_range_rescued": {},
+ "sfizz_notes": 24,
+ "lengthened": 0,
+ "window": [
+  0.0,
+  21.0
+ ],
+ "seconds": 21.0,
+ "mp3": "/home/claude/immollimma/requests/villa/cellar/out/audio.mp3",
+ "notation": {
+  "midi": "/home/claude/immollimma/requests/villa/cellar/out/score.mid",
+  "lost": {},
+  "musicxml": "/home/claude/immollimma/requests/villa/cellar/out/score.musicxml",
+  "pdf": "/home/claude/immollimma/requests/villa/cellar/out/score.pdf",
+  "grid": [
+   4,
+   3
+  ]
+ },
+ "qa": {
+  "gaps": [],
+  "clipped": 0,
+  "clicks": [],
+  "flat": [],
+  "bounds": [
+   7.2,
+   11.8,
+   15.2,
+   18.0
+  ],
+  "png": "/home/claude/immollimma/requests/villa/cellar/out/report.png"
+ },
+ "seconds_taken": 13.4
+}
