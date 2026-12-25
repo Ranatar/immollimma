@@ -1,0 +1,88 @@
+{
+ "backend": "plain",
+ "libraries": [
+  "plain",
+  "sso",
+  "vsco"
+ ],
+ "licenses": [
+  "Sonatina Symphonic Orchestra (Mattias Westlund; SFZ by P. Eastman), CC Sampling Plus 1.0 — not for advertising",
+  "VSCO 2 Community Edition (Versilian Studios, Sam Gossner), CC0"
+ ],
+ "by_instrument": {
+  "celesta@sso": 21,
+  "choir@sso": 15,
+  "cl_sus@plain": 6,
+  "harp@plain": 25,
+  "ob_sus@plain": 12,
+  "org_quiet@plain": 15,
+  "piano@vsco": 97,
+  "vc_sus@plain": 6,
+  "vibes@sso": 12,
+  "vln_harm@sso": 6
+ },
+ "substitutions": {},
+ "missing": {},
+ "out_of_range_rescued": {},
+ "sfizz_notes": 67,
+ "lengthened": 0,
+ "window": [
+  0.0,
+  163.29999999999998
+ ],
+ "seconds": 163.29999999999998,
+ "mp3": "/home/claude/immollimma/requests/villa-dreams/out/audio.mp3",
+ "notation": {
+  "midi": "/home/claude/immollimma/requests/villa-dreams/out/score.mid",
+  "lost": {},
+  "musicxml": "/home/claude/immollimma/requests/villa-dreams/out/score.musicxml",
+  "pdf": "/home/claude/immollimma/requests/villa-dreams/out/score.pdf",
+  "grid": [
+   4,
+   3
+  ]
+ },
+ "qa": {
+  "gaps": [
+   [
+    22.6,
+    28.4
+   ],
+   [
+    48.7,
+    56.8
+   ],
+   [
+    79.3,
+    84.2
+   ],
+   [
+    103.0,
+    107.5
+   ],
+   [
+    130.0,
+    135.4
+   ]
+  ],
+  "clipped": 0,
+  "clicks": [],
+  "flat": [],
+  "bounds": [
+   8.2,
+   11.8,
+   28.5,
+   56.0,
+   56.5,
+   84.2,
+   89.8,
+   107.8,
+   135.5,
+   136.5,
+   141.5,
+   154.2
+  ],
+  "png": "/home/claude/immollimma/requests/villa-dreams/out/report.png"
+ },
+ "seconds_taken": 29.6
+}
