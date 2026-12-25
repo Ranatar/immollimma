@@ -1,0 +1,149 @@
+{
+ "backend": "plain",
+ "libraries": [
+  "plain",
+  "sso",
+  "vsco"
+ ],
+ "licenses": [
+  "Sonatina Symphonic Orchestra (Mattias Westlund; SFZ by P. Eastman), CC Sampling Plus 1.0 — not for advertising",
+  "VSCO 2 Community Edition (Versilian Studios, Sam Gossner), CC0"
+ ],
+ "by_instrument": {
+  "cb_pizz@plain": 3,
+  "cb_sus@plain": 6,
+  "celesta@sso": 3,
+  "choir@sso": 17,
+  "cl_sus@plain": 6,
+  "fl_vib@vsco": 10,
+  "harp@plain": 30,
+  "hn_sus@plain": 8,
+  "ob_sus@plain": 8,
+  "org_quiet@plain": 25,
+  "org_reed@sso": 7,
+  "piano@vsco": 43,
+  "tpt_mute@plain": 7,
+  "tubular@vsco": 5,
+  "vc_pizz@plain": 8,
+  "vc_sus@plain": 15,
+  "vibes@sso": 13,
+  "vla_pizz@plain": 16
+ },
+ "substitutions": {},
+ "missing": {},
+ "out_of_range_rescued": {},
+ "sfizz_notes": 65,
+ "lengthened": 0,
+ "window": [
+  0.0,
+  134.54999999999993
+ ],
+ "seconds": 134.54999999999993,
+ "mp3": "/home/claude/immollimma/requests/villa-motifs/out/audio.mp3",
+ "notation": {
+  "midi": "/home/claude/immollimma/requests/villa-motifs/out/score.mid",
+  "lost": {},
+  "musicxml": "/home/claude/immollimma/requests/villa-motifs/out/score.musicxml",
+  "pdf": "/home/claude/immollimma/requests/villa-motifs/out/score.pdf",
+  "grid": [
+   4,
+   3
+  ]
+ },
+ "qa": {
+  "gaps": [
+   [
+    12.5,
+    15.1
+   ],
+   [
+    24.7,
+    30.3
+   ],
+   [
+    41.1,
+    43.4
+   ],
+   [
+    54.2,
+    56.0
+   ],
+   [
+    65.1,
+    68.2
+   ],
+   [
+    79.5,
+    81.6
+   ],
+   [
+    84.5,
+    87.1
+   ],
+   [
+    88.8,
+    92.3
+   ],
+   [
+    95.6,
+    97.8
+   ],
+   [
+    100.6,
+    103.3
+   ],
+   [
+    106.4,
+    108.5
+   ],
+   [
+    111.3,
+    113.7
+   ],
+   [
+    122.6,
+    125.5
+   ]
+  ],
+  "clipped": 0,
+  "clicks": [],
+  "flat": [],
+  "bounds": [
+   15.2,
+   30.5,
+   43.5,
+   48.5,
+   56.0,
+   68.2,
+   98.0,
+   103.5,
+   108.8,
+   109.8,
+   126.8,
+   131.8
+  ],
+  "png": "/home/claude/immollimma/requests/villa-motifs/out/report.png"
+ },
+ "parts_lufs": {
+  "Clarinetto": -23.9,
+  "Oboe (tenora)": -25.2,
+  "Flauto": -26.9,
+  "Tromba (sordina)": -27.3,
+  "Arpa": -28.3,
+  "Pizzicato": -29.7,
+  "Corno": -30.0,
+  "Archi bassi": -34.4,
+  "Campane": -34.9,
+  "Vibrafono": -35.3,
+  "Organo (melodia)": -35.7,
+  "Contrabbasso": -36.1,
+  "Celesta": -36.5,
+  "Violoncello (Lin)": -37.9,
+  "Organo (coro)": -38.8,
+  "Coro (a bocca chiusa)": -39.5,
+  "Contrabbasso (pizz.)": -39.9,
+  "Organo (pedale)": -39.9,
+  "Pianoforte": -43.8
+ },
+ "seconds_taken": 37.5
+}

@@ -1,0 +1,270 @@
+{
+ "title": "Villa Aureliana — мотивы хранителей",
+ "styles": [
+  "impressionist",
+  "classical"
+ ],
+ "seconds": 134.55,
+ "tempo_bpm": 60,
+ "meter": "4/4",
+ "key": null,
+ "language": "modal",
+ "library": "plain",
+ "library_notes": [
+  "afl_sus, celesta, choir, eh_sus, org_reed, vibes, vln_harm есть только в Sonatina — для них Sonatina (не для рекламы)."
+ ],
+ "defaults": [
+  "duration_s",
+  "sync.video_file",
+  "key",
+  "ensemble.exclude",
+  "dramaturgy.climax_s",
+  "themes",
+  "silences"
+ ],
+ "sections": [
+  {
+   "t0": 0.5,
+   "t1": 15.1,
+   "label": "motif-aureli",
+   "mood": "",
+   "intensity": 0.5,
+   "note": "",
+   "leader": "vla_sus",
+   "texture": "колокольная пентатоника",
+   "register": "high",
+   "pulse": "slow",
+   "dynamic": "p"
+  },
+  {
+   "t0": 15.1,
+   "t1": 30.3,
+   "label": "motif-irena",
+   "mood": "",
+   "intensity": 0.5,
+   "note": "",
+   "leader": "fl_sus",
+   "texture": "соло альтовой флейты над педалью",
+   "register": "mid",
+   "pulse": "irregular",
+   "dynamic": "p"
+  },
+  {
+   "t0": 30.3,
+   "t1": 43.4,
+   "label": "motif-hartley",
+   "mood": "",
+   "intensity": 0.5,
+   "note": "",
+   "leader": "cl_sus",
+   "texture": "параллельные нонаккорды",
+   "register": "mid",
+   "pulse": "none",
+   "dynamic": "p"
+  },
+  {
+   "t0": 43.4,
+   "t1": 56.0,
+   "label": "motif-nina",
+   "mood": "",
+   "intensity": 0.5,
+   "note": "",
+   "leader": "tubular",
+   "texture": "колокольная пентатоника",
+   "register": "high",
+   "pulse": "irregular",
+   "dynamic": "p"
+  },
+  {
+   "t0": 56.0,
+   "t1": 68.2,
+   "label": "motif-javier",
+   "mood": "",
+   "intensity": 0.5,
+   "note": "",
+   "leader": "vla_pizz",
+   "texture": "арпеджио арфы и челесты",
+   "register": "high",
+   "pulse": "slow",
+   "dynamic": "p"
+  },
+  {
+   "t0": 68.2,
+   "t1": 81.6,
+   "label": "motif-lin",
+   "mood": "",
+   "intensity": 0.5,
+   "note": "",
+   "leader": "cl_sus",
+   "texture": "соло альтовой флейты над педалью",
+   "register": "high",
+   "pulse": "irregular",
+   "dynamic": "p"
+  },
+  {
+   "t0": 81.6,
+   "t1": 87.1,
+   "label": "motif-aureli-head",
+   "mood": "",
+   "intensity": 0.5,
+   "note": "",
+   "leader": "vc_pizz",
+   "texture": "соло альтовой флейты над педалью",
+   "register": "mid",
+   "pulse": "none",
+   "dynamic": "p"
+  },
+  {
+   "t0": 87.1,
+   "t1": 92.3,
+   "label": "motif-irena-head",
+   "mood": "",
+   "intensity": 0.5,
+   "note": "",
+   "leader": "vln_harm",
+   "texture": "параллельные нонаккорды",
+   "register": "high",
+   "pulse": "irregular",
+   "dynamic": "p"
+  },
+  {
+   "t0": 92.3,
+   "t1": 97.85,
+   "label": "motif-hartley-head",
+   "mood": "",
+   "intensity": 0.5,
+   "note": "",
+   "leader": "celesta",
+   "texture": "соло альтовой флейты над педалью",
+   "register": "high",
+   "pulse": "slow",
+   "dynamic": "p"
+  },
+  {
+   "t0": 97.85,
+   "t1": 103.35,
+   "label": "motif-nina-head",
+   "mood": "",
+   "intensity": 0.5,
+   "note": "",
+   "leader": "eh_sus",
+   "texture": "соло альтовой флейты над педалью",
+   "register": "mid",
+   "pulse": "irregular",
+   "dynamic": "p"
+  },
+  {
+   "t0": 103.35,
+   "t1": 108.55,
+   "label": "motif-javier-head",
+   "mood": "",
+   "intensity": 0.5,
+   "note": "",
+   "leader": "fl_sus",
+   "texture": "арпеджио арфы и челесты",
+   "register": "mid",
+   "pulse": "slow",
+   "dynamic": "p"
+  },
+  {
+   "t0": 108.55,
+   "t1": 113.75,
+   "label": "motif-lin-head",
+   "mood": "",
+   "intensity": 0.5,
+   "note": "",
+   "leader": "choir",
+   "texture": "флажолеты струнных",
+   "register": "mid",
+   "pulse": "none",
+   "dynamic": "p"
+  },
+  {
+   "t0": 113.75,
+   "t1": 125.95,
+   "label": "house-chord",
+   "mood": "",
+   "intensity": 0.5,
+   "note": "",
+   "leader": "celesta",
+   "texture": "параллельные нонаккорды",
+   "register": "high",
+   "pulse": "irregular",
+   "dynamic": "p"
+  },
+  {
+   "t0": 125.95,
+   "t1": 134.55,
+   "label": "colonel",
+   "mood": "",
+   "intensity": 0.5,
+   "note": "",
+   "leader": "fl_vib",
+   "texture": "соло альтовой флейты над педалью",
+   "register": "high",
+   "pulse": "slow",
+   "dynamic": "p"
+  }
+ ],
+ "hits": [],
+ "silences": [],
+ "themes": [],
+ "characters": [
+  {
+   "name": "Теодоро Аурели",
+   "description": "строитель, Виченца, род. около 1851, в доме с 1921; мерил комнаты, прежде чем запомнить. Звук: орган, тихий регистр с язычковым (org_quiet, org_reed); миксолидийский ре; ровные половинные, 3/2; фразы равной длины, как пролёты; ячейка — кварта вверх, шаг вниз, возврат",
+   "evolution": "портрет, без событий сюжета"
+  },
+  {
+   "name": "Ирена Вальд",
+   "description": "пианистка, Вена, 1934–1951; от неё в рояле остались шесть тактов. Звук: рояль (piano, Sonatina); до мажор; ломаный аккорд прелюдии Баха, но с собственной верхней нотой; ячейка — первые шесть тактов прелюдии без седьмого",
+   "evolution": "портрет, без событий сюжета"
+  },
+  {
+   "name": "Сэмюэл Хартли",
+   "description": "учитель географии и наблюдатель неба, Хаддерсфилд, 1951–1966. Звук: валторна и альты, хор без слов в тени (hn_sus, vla_sus, choir); дорийский соль; английская гимническая гармония, параллельные трезвучия; ячейка — широкий ход вверх и долгий звук («горизонт»)",
+   "evolution": "портрет, без событий сюжета"
+  },
+  {
+   "name": "Нина Ершова",
+   "description": "переводчица, Ленинград, 1966–1989; печатала на машинке. Звук: кларнет над пиццикато (cl_sus, vc_pizz, vla_pizz); натуральный ля минор; ударение фразы смещено, как перевод, отстающий от оригинала; ячейка — ритм машинки: шесть ударов и звонок каретки",
+   "evolution": "портрет, без событий сюжета"
+  },
+  {
+   "name": "Хавьер Сольер",
+   "description": "инженер, Террасса, 1989–2008; чинил всё, вёл журнал починок. Звук: гобой как тенора каталонской коблы, арфа вместо гитары (ob_sus, harp); лидийский фа; ритм сарданы (короткие и длинные шаги); ячейка — стук крана «тук, тук-тук, тук, тук… тук-тук»",
+   "evolution": "портрет, без событий сюжета"
+  },
+  {
+   "name": "Лин Мэй",
+   "description": "Цзилинь, 2008–2025; играла в шахматы сама с собой. Звук: флейта с вибрато, вибрафон, арфа флажолетами (fl_vib, vibes, harp); пентатоника с опорой на ля (минор — от малой терции); ячейка — ход фигуры: три шага и пауза («доска без края»)",
+   "evolution": "портрет, без событий сюжета"
+  }
+ ],
+ "avoid": [
+  "доминантовые каденции",
+  "марш",
+  "квадратный пульс",
+  "литавры fortissimo",
+  "фанфар, ударных, андалузской каденции, туристических примет (гитары, эрху нет в библиотеках — не имитировать карикатурно)"
+ ],
+ "devices": [
+  "pad (тихо, с атакой)",
+  "arpeggio(harp/celesta)",
+  "melody",
+  "swell"
+ ],
+ "ending": "cadence",
+ "deliver": [
+  "mp3",
+  "wav",
+  "midi",
+  "pdf",
+  "report"
+ ],
+ "sketch": {
+  "sketch_first": true,
+  "sketch_seconds": 20,
+  "ask_before_full": false
+ }
+}
