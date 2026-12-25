@@ -33,7 +33,7 @@
 | `forms/` | HTML-формы (GitHub Pages) |
 | `examples/` | эталоны: `chorale_prelude` (барокко, ноты), `nocturne` (импрессионизм, две библиотеки), `phase` (минимализм), `rsfgr` (музыка к видео Р.С.Ф.Г.Р. 1920–2000) |
 | `requests/` | заказы: бриф, метки, план, партитура-код, отчёт, ноты |
-| `tools/` | `setup.sh` (среда с нуля), `calibrate.py`, `index_samples.py`, `export_registry.py`, `selftest.sh` |
+| `tools/` | `setup.sh` (среда с нуля), `calibrate.py`, `index_samples.py`, `export_registry.py`, `selftest.sh`; `villa_cut.py`, `villa_samples.py` — нарезка пьес и наборов нот для Villa Aureliana |
 | `docs/` | [libraries.md](docs/libraries.md) — разбор библиотек и возможностей; [guide.md](docs/guide.md) — устройство; [pitfalls.md](docs/pitfalls.md) — грабли |
 | `bin/libsfizz.so` | движок SFZ (sfizz, BSD-2, собран под Ubuntu 24.04 x86-64) |
 
