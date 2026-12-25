@@ -1,0 +1,64 @@
+{
+ "version": 1,
+ "title": "Fields Above Huddersfield (пластинка Хартли)",
+ "purpose": "game",
+ "duration_s": 160,
+ "sync": {
+  "mode": "none"
+ },
+ "style": {
+  "cards": [
+   "sacred_choral",
+   "impressionist"
+  ],
+  "mood": "английская пасторальная хоровая прелюдия: хор без слов, струнные, валторна; простор, небо, горизонт; гармония параллельными трезвучиями в духе Воан-Уильямса",
+  "references": "ячейка хранителя присутствует, но не как цитата мотива целиком: пластинка — его мир, мотив — его подпись. Мотив: валторна и альты, хор без слов в тени (hn_sus, vla_sus, choir); дорийский соль; английская гимническая гармония, параллельные трезвучия; ячейка — широкий ход вверх и долгий звук («горизонт»)",
+  "avoid": "андалузской каденции, эпических тутти, ударной установки"
+ },
+ "language": "modal",
+ "key": "G dorian",
+ "tempo_bpm": 58,
+ "meter": "3/4",
+ "ensemble": {
+  "size": "custom",
+  "include": [
+   "choir",
+   "vla_sus",
+   "vc_sus",
+   "vln_sus",
+   "hn_sus",
+   "cb_sus"
+  ],
+  "exclude": [],
+  "noises": false,
+  "processing": true
+ },
+ "library": "sso",
+ "commercial_ad": false,
+ "dramaturgy": {
+  "arc": "самостоятельная пьеса для граммофона в комнате: A–B–A′ или вариации; хотя бы один сквозной процесс",
+  "ending": "cadence"
+ },
+ "themes": [],
+ "characters": [
+  {
+   "name": "Сэмюэл Хартли",
+   "description": "учитель географии и наблюдатель неба, Хаддерсфилд, 1951–1966",
+   "evolution": "портрет"
+  }
+ ],
+ "silences": [],
+ "deliver": [
+  "mp3",
+  "wav",
+  "midi",
+  "pdf",
+  "report"
+ ],
+ "iteration": {
+  "sketch_first": true,
+  "sketch_seconds": 45,
+  "ask_before_full": false
+ },
+ "notes": "Шеллак-78 1950-х, моно. Обработка эпохи — p.meta['post'] = [{'kind':'archive','points':[{\"t\": 0, \"lp\": 7000, \"hp\": 100, \"width\": 0, \"crackle\": 0.4, \"hiss\": 0.3}]}]. Музыка для 3D-сцены Villa Aureliana (Ranatar/html-generated, visual/mansion). План — visual/mansion/docs/plan-music.md. Встраивается в страницу файлом Opus; дом не играет фоновую музыку, поэтому пьеса должна быть законченной сама по себе и не рассчитывать на подложку."
+}

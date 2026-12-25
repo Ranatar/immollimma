@@ -1,0 +1,64 @@
+{
+ "version": 1,
+ "title": "Доска без края (пластинка Лин)",
+ "purpose": "game",
+ "duration_s": 160,
+ "sync": {
+  "mode": "none"
+ },
+ "style": {
+  "cards": [
+   "impressionist",
+   "minimalism"
+  ],
+  "mood": "пентатоническая пьеса: флейта, вибрафон, арфа, струнные флажолетами; ходы по доске — фразы по три шага и пауза, каждый раз на кварту дальше; снег за окном поезда",
+  "references": "ячейка хранителя присутствует, но не как цитата мотива целиком: пластинка — его мир, мотив — его подпись. Мотив: флейта с вибрато, вибрафон, арфа флажолетами (fl_vib, vibes, harp); пентатоника с опорой на ля (минор — от малой терции); ячейка — ход фигуры: три шага и пауза («доска без края»)",
+  "avoid": "андалузской каденции, эпических тутти, ударной установки"
+ },
+ "language": "modal",
+ "key": "A minor pentatonic",
+ "tempo_bpm": 63,
+ "meter": "4/4",
+ "ensemble": {
+  "size": "custom",
+  "include": [
+   "fl_vib",
+   "vibes",
+   "harp",
+   "vln_harm",
+   "vla_harm",
+   "vc_sus"
+  ],
+  "exclude": [],
+  "noises": false,
+  "processing": true
+ },
+ "library": "sso",
+ "commercial_ad": false,
+ "dramaturgy": {
+  "arc": "самостоятельная пьеса для граммофона в комнате: A–B–A′ или вариации; хотя бы один сквозной процесс",
+  "ending": "cadence"
+ },
+ "themes": [],
+ "characters": [
+  {
+   "name": "Лин Мэй",
+   "description": "Цзилинь, 2008–2025; играла в шахматы сама с собой",
+   "evolution": "портрет"
+  }
+ ],
+ "silences": [],
+ "deliver": [
+  "mp3",
+  "wav",
+  "midi",
+  "pdf",
+  "report"
+ ],
+ "iteration": {
+  "sketch_first": true,
+  "sketch_seconds": 45,
+  "ask_before_full": false
+ },
+ "notes": "Цифровая запись 2010-х: стерео, без шума. Минор слышен от малой терции (гипотеза о пентатонике в taste.md). Музыка для 3D-сцены Villa Aureliana (Ranatar/html-generated, visual/mansion). План — visual/mansion/docs/plan-music.md. Встраивается в страницу файлом Opus; дом не играет фоновую музыку, поэтому пьеса должна быть законченной сама по себе и не рассчитывать на подложку."
+}

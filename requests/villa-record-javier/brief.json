@@ -1,0 +1,65 @@
+{
+ "version": 1,
+ "title": "Sardana de l'aixeta (пластинка Хавьера)",
+ "purpose": "game",
+ "duration_s": 150,
+ "sync": {
+  "mode": "none"
+ },
+ "style": {
+  "cards": [
+   "classical",
+   "march_hymn"
+  ],
+  "mood": "сардана для маленькой коблы: гобой в роли теноры, флейта, труба и тромбон, арфа, контрабас; короткие и длинные шаги сарданы; солнечно, но без открытки; ячейка — ритм стука крана",
+  "references": "ячейка хранителя присутствует, но не как цитата мотива целиком: пластинка — его мир, мотив — его подпись. Мотив: гобой как тенора каталонской коблы, арфа вместо гитары (ob_sus, harp); лидийский фа; ритм сарданы (короткие и длинные шаги); ячейка — стук крана «тук, тук-тук, тук, тук… тук-тук»",
+  "avoid": "андалузской каденции, эпических тутти, ударной установки"
+ },
+ "language": "modal",
+ "key": "F lydian",
+ "tempo_bpm": 104,
+ "meter": "6/8",
+ "ensemble": {
+  "size": "custom",
+  "include": [
+   "ob_sus",
+   "fl_sus",
+   "tpt_sus",
+   "tbn_sus",
+   "harp",
+   "cb_pizz",
+   "cb_sus"
+  ],
+  "exclude": [],
+  "noises": false,
+  "processing": true
+ },
+ "library": "auto",
+ "commercial_ad": false,
+ "dramaturgy": {
+  "arc": "самостоятельная пьеса для граммофона в комнате: A–B–A′ или вариации; хотя бы один сквозной процесс",
+  "ending": "cadence"
+ },
+ "themes": [],
+ "characters": [
+  {
+   "name": "Хавьер Сольер",
+   "description": "инженер, Террасса, 1989–2008; чинил всё, вёл журнал починок",
+   "evolution": "портрет"
+  }
+ ],
+ "silences": [],
+ "deliver": [
+  "mp3",
+  "wav",
+  "midi",
+  "pdf",
+  "report"
+ ],
+ "iteration": {
+  "sketch_first": true,
+  "sketch_seconds": 45,
+  "ask_before_full": false
+ },
+ "notes": "Компакт-диск 1990-х: стерео, без шума (post не нужен). Музыка для 3D-сцены Villa Aureliana (Ranatar/html-generated, visual/mansion). План — visual/mansion/docs/plan-music.md. Встраивается в страницу файлом Opus; дом не играет фоновую музыку, поэтому пьеса должна быть законченной сама по себе и не рассчитывать на подложку."
+}

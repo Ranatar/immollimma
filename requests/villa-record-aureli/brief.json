@@ -1,0 +1,60 @@
+{
+ "version": 1,
+ "title": "Ricercar per l'organo di casa (валик Аурели)",
+ "purpose": "game",
+ "duration_s": 150,
+ "sync": {
+  "mode": "none"
+ },
+ "style": {
+  "cards": [
+   "baroque",
+   "sacred_choral"
+  ],
+  "mood": "ричеркар в духе Фрескобальди, тихий домашний орган; строгое имитационное письмо на ячейке Аурели",
+  "references": "ячейка хранителя присутствует, но не как цитата мотива целиком: пластинка — его мир, мотив — его подпись. Мотив: орган, тихий регистр с язычковым (org_quiet, org_reed); миксолидийский ре; ровные половинные, 3/2; фразы равной длины, как пролёты; ячейка — кварта вверх, шаг вниз, возврат",
+  "avoid": "андалузской каденции, эпических тутти, ударной установки"
+ },
+ "language": "modal",
+ "key": "D mixolydian",
+ "tempo_bpm": 56,
+ "meter": "3/2",
+ "ensemble": {
+  "size": "custom",
+  "include": [
+   "org_quiet",
+   "org_reed"
+  ],
+  "exclude": [],
+  "noises": false,
+  "processing": true
+ },
+ "library": "auto",
+ "commercial_ad": false,
+ "dramaturgy": {
+  "arc": "самостоятельная пьеса для граммофона в комнате: A–B–A′ или вариации; хотя бы один сквозной процесс",
+  "ending": "cadence"
+ },
+ "themes": [],
+ "characters": [
+  {
+   "name": "Теодоро Аурели",
+   "description": "строитель, Виченца, род. около 1851, в доме с 1921; мерил комнаты, прежде чем запомнить",
+   "evolution": "портрет"
+  }
+ ],
+ "silences": [],
+ "deliver": [
+  "mp3",
+  "wav",
+  "midi",
+  "pdf",
+  "report"
+ ],
+ "iteration": {
+  "sketch_first": true,
+  "sketch_seconds": 45,
+  "ask_before_full": false
+ },
+ "notes": "Звучание воскового валика: моно, узкая полоса, сильный шум. Обработка эпохи — p.meta['post'] = [{'kind':'archive','points':[{\"t\": 0, \"lp\": 3500, \"hp\": 200, \"width\": 0, \"crackle\": 0.7, \"hiss\": 0.6}]}]. Музыка для 3D-сцены Villa Aureliana (Ranatar/html-generated, visual/mansion). План — visual/mansion/docs/plan-music.md. Встраивается в страницу файлом Opus; дом не играет фоновую музыку, поэтому пьеса должна быть законченной сама по себе и не рассчитывать на подложку."
+}

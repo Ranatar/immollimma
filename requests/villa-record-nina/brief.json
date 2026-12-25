@@ -1,0 +1,64 @@
+{
+ "version": 1,
+ "title": "Колыбельная для машинки (пластинка Нины)",
+ "purpose": "game",
+ "duration_s": 140,
+ "sync": {
+  "mode": "none"
+ },
+ "style": {
+  "cards": [
+   "impressionist",
+   "minimalism"
+  ],
+  "mood": "камерная пьеса: кларнет над струнными пиццикато и челестой; ритм машинки как остинато, которое понемногу сбивается и находит себя; ленинградская сдержанность 1970-х",
+  "references": "ячейка хранителя присутствует, но не как цитата мотива целиком: пластинка — его мир, мотив — его подпись. Мотив: кларнет над пиццикато (cl_sus, vc_pizz, vla_pizz); натуральный ля минор; ударение фразы смещено, как перевод, отстающий от оригинала; ячейка — ритм машинки: шесть ударов и звонок каретки",
+  "avoid": "андалузской каденции, эпических тутти, ударной установки"
+ },
+ "language": "tonal",
+ "key": "A minor",
+ "tempo_bpm": 72,
+ "meter": "6/8",
+ "ensemble": {
+  "size": "custom",
+  "include": [
+   "cl_sus",
+   "vc_pizz",
+   "vla_pizz",
+   "vln_pizz",
+   "celesta",
+   "cb_pizz"
+  ],
+  "exclude": [],
+  "noises": false,
+  "processing": true
+ },
+ "library": "auto",
+ "commercial_ad": false,
+ "dramaturgy": {
+  "arc": "самостоятельная пьеса для граммофона в комнате: A–B–A′ или вариации; хотя бы один сквозной процесс",
+  "ending": "cadence"
+ },
+ "themes": [],
+ "characters": [
+  {
+   "name": "Нина Ершова",
+   "description": "переводчица, Ленинград, 1966–1989; печатала на машинке",
+   "evolution": "портрет"
+  }
+ ],
+ "silences": [],
+ "deliver": [
+  "mp3",
+  "wav",
+  "midi",
+  "pdf",
+  "report"
+ ],
+ "iteration": {
+  "sketch_first": true,
+  "sketch_seconds": 45,
+  "ask_before_full": false
+ },
+ "notes": "Винил «Мелодии» 1970-х: узкое стерео, лёгкий треск. Обработка эпохи — p.meta['post'] = [{'kind':'archive','points':[{\"t\": 0, \"lp\": 12000, \"hp\": 60, \"width\": 0.5, \"crackle\": 0.15, \"hiss\": 0.1}]}]. Музыка для 3D-сцены Villa Aureliana (Ranatar/html-generated, visual/mansion). План — visual/mansion/docs/plan-music.md. Встраивается в страницу файлом Opus; дом не играет фоновую музыку, поэтому пьеса должна быть законченной сама по себе и не рассчитывать на подложку."
+}
